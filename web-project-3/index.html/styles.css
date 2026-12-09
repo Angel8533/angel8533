@@ -1,0 +1,130 @@
+
+
+
+
+
+h1{
+  display:flex;
+  align-items:center;
+  justify-content: center;
+  font-family: "Oi", serif;
+  font-weight: 400;
+  font-style: normal;
+  background-color:#D1B490 ;
+  color:#885A89;
+  border-radius: 10px;
+  border: solid 5px #000;
+}
+thead{
+  padding:10px;
+}
+caption{
+  background-color:#D1B490 ;
+  border-radius: 10px;
+  padding:10px 10px;
+  border: solid 5px #000;
+
+}
+
+
+
+body{
+  padding-top: 10px;
+  padding-left: 20px;
+  padding-right: 20px;
+  background-color:#CBCBD4;
+  border: solid 5px #000;
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  
+}
+
+footer{
+  padding-top: 70px;
+  display: flex;
+  font-family: "Henny Penny", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  border-top: 2px solid #000; 
+  padding-top: 15px;         
+  margin-top: 20px;
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+tr[class="read"]{
+  background-image: linear-gradient(to right, #708d81, #ffffff)
+}
+
+tr[class="to-read"]{
+  background-image: linear-gradient(to right, #885A89, #ffffff)
+}
+
+tr[class="in-progress"]{
+  background-image: linear-gradient(to right, #EE7B30, #ffffff)
+}
+
+span{
+  display:inline-block;
+}
+
+span[class="status"],
+span[class^="rate"] {
+  height: 1.5em;
+  width:7em;
+  padding: 2px 6px;
+}
+
+tr[class="to-read"]
+span[class="status"]{
+  border:2px solid #885A89;
+  border-radius: 10px;
+  background-image: linear-gradient(#ffff,#bf0603 )
+}
+
+tr[class="read"]
+span[class="status"]{
+  border:2px solid #708d81;
+  border-radius: 10px;
+  background-image: linear-gradient(#ffff,#708d81 )
+}
+
+tr[class="in-progress"]
+span[class="status"]{
+  border:2px solid #f4d58d;
+  border-radius: 10px;
+  background-image: linear-gradient(#ffff,#f4d58d )
+}
+
+span[class^="rate"] > span{
+  border:1px solid #2a1747;
+  border-radius: 50%;
+  margin:2px;
+  height:14px;
+  width:14px;
+  background-color:#ffff;
+}
+
+span[class~="one"]:first-child{
+  background-image: linear-gradient(#ffd34d, #e0a800);
+}
+
+span[class~="two"] :nth-child(-n + 2){
+  background-image: linear-gradient(#ffd34d, #e0a800)
+}
+
+
+span[class~="three"] span{
+  background-image: linear-gradient(#ffd34d, #e0a800)
+}

@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>NFL Football Sunday Survey</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+
+  <body>
+    <main>
+      <h1 id="title">NFL Football Sunday Survey</h1>
+      <img src="football.jpg" alt="football huddle" />
+      <p id="description">
+        This survey is to gather your thoughts about NFL Sundays now that they
+        are BACK!
+      </p>
+
+      <form method="post" id="survey-form">
+        <p>
+          <label id="name-label" for="name">First and last name</label><br />
+          <input
+            placeholder="Enter your first and last name"
+            type="text"
+            id="name"
+            required
+          />
+        </p>
+
+        <p>
+          <label id="email-label" for="email">Email Address</label><br />
+          <input
+            placeholder="Enter a valid email"
+            id="email"
+            required
+            type="email"
+            name="email"
+          />
+        </p>
+
+        <p>
+          <label for="dropdown">NFL Experience</label><br />
+          <select id="dropdown" name="football_experience">
+            <option value="Noob">I never watch it</option>
+            <option value="novice">I only watch one game a week</option>
+            <option value="Regular">I watch every game</option>
+            <option value="pro">I play fantasy and watch every game</option>
+          </select>
+        </p>
+
+        <p>
+          <label id="number-label" for="number"
+            >How easy is it to watch your team? (1–5)</label
+          ><br />
+          <input
+            placeholder="Select"
+            id="number"
+            type="number"
+            min="1"
+            max="5"
+          />
+        </p>
+
+        <p>
+          Do you watch with other people?<br />
+          <input type="radio" id="yes" name="watch_group" value="yes" />
+          <label for="yes">Yes</label><br />
+
+          <input type="radio" id="no" name="watch_group" value="no" />
+          <label for="no">No</label><br />
+
+          <input
+            type="radio"
+            id="sometimes"
+            name="watch_group"
+            value="sometimes"
+          />
+          <label for="sometimes">Sometimes</label>
+        </p>
+
+        <p>
+          What is your favorite part of the season?<br />
+          <input type="checkbox" id="wk1" name="fav_part" value="week1-5" />
+          <label for="wk1">Week 1--5</label><br />
+
+          <input type="checkbox" id="wk2" name="fav_part" value="week5-10" />
+          <label for="wk2">Week 5--10</label><br />
+
+          <input
+            type="checkbox"
+            id="playoffs"
+            name="fav_part"
+            value="playoffs"
+          />
+          <label for="playoffs">Playoffs!!</label>
+        </p>
+
+        <p>
+          <label for="comments">Any other feedback:</label><br />
+          <textarea
+            id="comments"
+            name="comments"
+            rows="4"
+            cols="50"
+            placeholder="Enter your comments here"
+          ></textarea>
+        </p>
+
+        <p>
+          <input type="submit" id="submit" />
+        </p>
+      </form>
+    </main>
+    <footer>
+      <p>Angel M. FallSept 15, 2026 COSW 20 web project 1</p>
+    </footer>
+  </body>
+</html>

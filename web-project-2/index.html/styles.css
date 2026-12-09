@@ -1,0 +1,62 @@
+body {
+  background-color: rgb(118, 7, 7);
+  font-family: "Jim Nightshade", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
+h1 {
+  display: flex;
+  justify-content: center;
+  font-family: "Rye", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+#playing-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+.card,
+.card1 {
+  height: 30px;
+  width: 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.head_img {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+  display: block;
+  margin: 0 auto;
+}
+.card1 {
+  width: 200px;
+  height: 200px;
+  object-fit: contain;
+}
+
+.green_bar {
+  background-color: green;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+.game_des {
+  background-color: goldenrod;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
+h2 {
+  background-color: goldenrod;
+  width: fit-content;
+  box-shadow: 3px 3px 6px rgba(0, 0, 0, 0.4);
+  padding: 4px 10px;
+  border-radius: 4px;
+}
